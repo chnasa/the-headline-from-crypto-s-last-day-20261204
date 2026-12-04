@@ -9,11 +9,11 @@ Entry for make.fun's **The Headline From Crypto's Last Day** bounty
 
 ## The headline
 
-> CRYPTO DIES AT 17; BANKS SEND FLOWERS, PAY $18.50 FOR THE WREATH, THEN CHARGE THE ESTATE $35 A MONTH FOR HOLDING IT IN STORAGE UNTIL PROBATE.
+> CRYPTO DIES AT 17; BANKS SEND FLOWERS, PAY $18.50 FOR THE WREATH, THEN BILL THE ESTATE $35 A MONTH UNTIL PROBATE.
 
-141 characters, one line. An obituary-style headline: crypto dies at 17,
-the banks it promised to bury send flowers — and bill the estate for holding
-them in storage until probate.
+113 characters, one line. An obituary-style headline: crypto dies at 17,
+the banks it promised to bury send flowers — and bill the estate for them
+until probate.
 
 ## How it works
 
@@ -38,6 +38,12 @@ Variant r3 rewrites the winner as a single flowing sentence (same two
 numbers, payoff in the final words, "in storage until probate") and won
 its pairwise checks against the original and the other revision
 (Cohere Fun 9/8, Twist 9/7 vs v16; head-to-head win vs r2).
+
+**Revision s1 (4 Dec, after panel R2):** Cohere and Gemini agreed r3's tail
+after FLOWERS was too long and narrative. s1 cuts it to the shortest form
+("THEN BILL THE ESTATE $35 A MONTH UNTIL PROBATE", 113 characters) and won
+its pairwise checks (2–0 vs r3 with Cohere + Groq; head-to-head win vs s2).
+The long provenance comment in main.py was also trimmed (code judge's note).
 
 ## License
 
