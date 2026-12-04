@@ -9,10 +9,11 @@ Entry for make.fun's **The Headline From Crypto's Last Day** bounty
 
 ## The headline
 
-> CRYPTO DIES AT 17; BANKS SEND FLOWERS: The institutions it promised to bury pay $18.50 for the wreath, then charge the estate a $35 monthly fee for holding it.
+> CRYPTO DIES AT 17; BANKS SEND FLOWERS, PAY $18.50 FOR THE WREATH, THEN CHARGE THE ESTATE $35 A MONTH FOR HOLDING IT IN STORAGE UNTIL PROBATE.
 
-159 characters, one line. An obituary-style headline: crypto dies at 17,
-the banks it promised to bury send flowers — and bill the estate for them.
+141 characters, one line. An obituary-style headline: crypto dies at 17,
+the banks it promised to bury send flowers — and bill the estate for holding
+them in storage until probate.
 
 ## How it works
 
@@ -30,6 +31,13 @@ cat /output/entry.txt
 and the payoff in the final words) were played in a 4-round Swiss pairwise
 tournament judged by Groq / Cohere / Gemini against the bounty judge's
 brief. The winner went 4–0–0.
+
+**Revision (4 Dec, after panel R1):** the panel split 2–1 — Groq asked for
+the second half to read as one headline, not a headline plus a sub-headline.
+Variant r3 rewrites the winner as a single flowing sentence (same two
+numbers, payoff in the final words, "in storage until probate") and won
+its pairwise checks against the original and the other revision
+(Cohere Fun 9/8, Twist 9/7 vs v16; head-to-head win vs r2).
 
 ## License
 
